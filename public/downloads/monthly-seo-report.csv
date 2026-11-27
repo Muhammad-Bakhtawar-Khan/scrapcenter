@@ -1,0 +1,16 @@
+month,metric,value,source,notes
+,Organic sessions,,Analytics,Not connected
+,Organic landing pages,,Analytics,Not connected
+,Search impressions,,Google Search Console,Not connected
+,Search clicks,,Google Search Console,Not connected
+,Click through rate,,Google Search Console,Not connected
+,Average position,,Google Search Console,Not connected
+,Bing search clicks,,Bing Webmaster Tools,Not connected
+,Phone clicks,,GA4 contact_click,Requires confirmed number and configured analytics
+,WhatsApp clicks,,GA4 contact_click,Requires confirmed number and configured analytics
+,Quotation submissions,,Payload enquiries,Count only quotation requests
+,Pickup requests,,Payload enquiries,Count only pickup requests
+,Industrial enquiries,,Payload enquiries,Count only industrial requests
+,Qualified leads,,Payload enquiries,Staff classification required
+,Lead conversion rate,,Analytics plus qualified leads,Use a documented denominator
+,Attributed revenue,,Owner transaction records,Do not infer revenue from pageviews

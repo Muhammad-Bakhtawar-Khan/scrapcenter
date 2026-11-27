@@ -1,0 +1,10 @@
+{
+  "description": "Explore scrap buying and collection services in Karachi, check accepted materials, and request a quote by sharing photos, quantity, and location.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

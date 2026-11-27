@@ -1,0 +1,23 @@
+{
+  "count": 5100,
+  "status": "unresearched",
+  "note": "5,100 candidate research records, including English, Urdu and Roman Urdu. Business relevance is informed by the owner brief; search demand, competition and distinct intent are not validated. These are not 5,100 published or researched-to-completion pages.",
+  "categories": {
+    "core-services": 40,
+    "materials": 160,
+    "educational-guides": 180,
+    "industrial": 120,
+    "commercial-household": 100,
+    "location-candidates": 350,
+    "material-location": 400,
+    "price-education": 100,
+    "questions": 150,
+    "industry-resources": 100,
+    "article-candidates": 200,
+    "urdu-roman-urdu": 100,
+    "extended-opportunities": 100,
+    "expanded-english-keywords": 2400,
+    "expanded-urdu-keywords": 300,
+    "expanded-roman-urdu-keywords": 300
+  }
+}
